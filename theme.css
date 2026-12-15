@@ -1,5 +1,5 @@
 /* =========================================================
-   Void — Obsidian theme  v1.1
+   Vanta Black — Obsidian theme  v1.1.1
    Absolute black interface, white UI text,
    moderate rounding, subtle translucency.
 
@@ -58,12 +58,6 @@ body.theme-light {
 
   /* ---------- Layout rhythm ---------- */
   --header-height: 40px;
-  --ribbon-width: 40px;
-  --ribbon-padding: var(--void-space-2) var(--void-space-2);
-  --nav-item-padding: var(--void-space-1) var(--void-space-2);
-  --nav-item-parent-padding: var(--void-space-1) var(--void-space-2);
-  --nav-item-children-padding-left: var(--void-space-2);
-  --nav-item-children-margin-left: var(--void-space-2);
   --file-margins: var(--void-space-8);
   --file-line-width: 720px;
   --p-spacing: var(--void-space-4);
@@ -74,6 +68,25 @@ body.theme-light {
   --line-height-normal: 1.5;
   --line-height-tight: 1.25;
 
+  /* ---------- Toggles: 40 x 24 track, 16 knob, 4 px gap on every side ---------- */
+  --toggle-width: 40px;
+  --toggle-border-width: 4px;
+  --toggle-radius: 999px;
+  --toggle-thumb-width: 16px;
+  --toggle-thumb-height: 16px;
+  --toggle-thumb-radius: 999px;
+  --toggle-thumb-color: var(--void-white);
+  --toggle-s-width: 32px;
+  --toggle-s-border-width: 4px;
+  --toggle-s-thumb-width: 12px;
+  --toggle-s-thumb-height: 12px;
+
+  /* ---------- Command palette ---------- */
+  --prompt-width: 720px;
+  --prompt-input-height: 40px;
+  --prompt-border-width: 1px;
+  --prompt-border-color: var(--void-white-10);
+
   /* ---------- Type scale ---------- */
   --font-text-size: 16px;
   --font-ui-smaller: 12px;
@@ -81,12 +94,7 @@ body.theme-light {
   --font-ui-medium: 16px;
   --font-ui-large: 20px;
 
-  /* ---------- Icons (4px grid) ---------- */
-  --icon-xs: 12px;
-  --icon-s: 16px;
-  --icon-m: 20px;
-  --icon-l: 24px;
-  --icon-xl: 32px;
+  /* ---------- Icons (default sizes keep the ribbon and sidebar centred) ---------- */
   --icon-stroke: 1.5px;
 
   /* ---------- Backgrounds ---------- */
@@ -230,22 +238,23 @@ body.theme-light {
   --shadow-l: 0 16px 48px rgba(0, 0, 0, 0.90);
 }
 
-/* ---------- Pure black everywhere ---------- */
-.workspace,
-.workspace-split,
-.workspace-tabs,
-.workspace-leaf,
-.workspace-leaf-content,
-.view-content,
-.workspace-ribbon,
-.workspace-drawer,
-.mod-root,
-.horizontal-main-container,
-.app-container,
-.titlebar,
-.mod-settings .vertical-tab-content,
-.mod-settings .vertical-tab-header {
-  background-color: var(--void-black) !important;
+/* ---------- Pure black everywhere ----------
+   The `body` prefix raises specificity instead of forcing the value. */
+body .workspace,
+body .workspace-split,
+body .workspace-tabs,
+body .workspace-leaf,
+body .workspace-leaf-content,
+body .view-content,
+body .workspace-ribbon,
+body .workspace-drawer,
+body .mod-root,
+body .horizontal-main-container,
+body .app-container,
+body .titlebar,
+body .mod-settings .vertical-tab-content,
+body .mod-settings .vertical-tab-header {
+  background-color: var(--void-black);
 }
 
 .workspace-split.mod-horizontal > * > .workspace-leaf-resize-handle,
@@ -254,16 +263,16 @@ body.theme-light {
 }
 
 /* ---------- Translucent floating layers (radius 16) ---------- */
-.menu,
-.suggestion-container,
-.tooltip,
-.popover,
-.prompt,
-.modal,
-.notice,
-.modal-container .modal,
-.hover-popover .popover {
-  background-color: var(--void-glass) !important;
+body .menu,
+body .suggestion-container,
+body .tooltip,
+body .popover,
+body .prompt,
+body .modal,
+body .notice,
+body .modal-container .modal,
+body .hover-popover .popover {
+  background-color: var(--void-glass);
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
   border: 1px solid var(--void-white-10);
@@ -323,13 +332,26 @@ body.theme-light {
   color: var(--void-white);
 }
 
-/* ---------- Sidebar items (uniform 4 / 8 padding) ---------- */
+/* ---------- Sidebar ---------- */
 .nav-file-title,
 .nav-folder-title,
 .tree-item-self {
   border-radius: var(--radius-s);
   color: var(--void-white-70);
-  padding: var(--void-space-1) var(--void-space-2);
+}
+
+/* Equal 8 px gutter on the left and right of the file explorer */
+body .nav-header {
+  padding: var(--void-space-2);
+}
+
+body .nav-files-container {
+  padding: 0 var(--void-space-2) var(--void-space-2);
+}
+
+/* A visible scrollbar would push the list off-centre: hide it in the file explorer (wheel and touch still scroll) */
+body .nav-files-container::-webkit-scrollbar {
+  width: 0;
 }
 
 .nav-file-title.is-active,
@@ -425,28 +447,41 @@ select,
   padding-inline-end: var(--void-space-8);
 }
 
-/* Command palette / quick switcher input */
-.prompt-input {
-  height: 40px;
-  padding-inline: var(--void-space-4);
-  border-radius: var(--radius-s);
+/* Command palette / quick switcher: 8 px gutter around the input, 16 px text inset */
+body .prompt {
+  padding: 0;
+  overflow: hidden;
 }
 
-/* ---------- Toggles (40 x 24, knob 16, gap 4 on every side) ---------- */
+body .prompt .prompt-input-container {
+  padding: var(--void-space-2);
+}
+
+body .prompt .prompt-input {
+  height: var(--prompt-input-height);
+  padding-inline: var(--void-space-4);
+  background-color: var(--void-white-05);
+  border: 1px solid var(--void-white-10);
+  border-radius: var(--radius-s);
+  box-shadow: none;
+}
+
+body .prompt .prompt-results {
+  padding: 0 var(--void-space-2) var(--void-space-2);
+}
+
+body .prompt .prompt-instructions {
+  padding: var(--void-space-2) var(--void-space-4);
+  border-top: 1px solid var(--void-white-10);
+}
+
+/* ---------- Toggles: size and position come from the --toggle-* variables, only colours here ---------- */
 .checkbox-container {
-  width: 40px;
-  height: 24px;
   background-color: var(--void-white-10);
-  border-radius: 999px;
 }
 
 .checkbox-container::after {
-  width: 16px;
-  height: 16px;
-  top: var(--void-space-1);
-  left: var(--void-space-1);
   background-color: var(--void-white);
-  border-radius: 999px;
 }
 
 .checkbox-container.is-enabled {
@@ -455,7 +490,6 @@ select,
 
 .checkbox-container.is-enabled::after {
   background-color: var(--void-black);
-  transform: translateX(16px);
 }
 
 /* ---------- Content blocks (radius 12, padding 16) ---------- */
