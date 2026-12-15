@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="screenshot.png" alt="VantaBlack theme preview" width="100%">
+  <img src="screenshot.png" alt="Vanta Black theme preview" width="100%">
 </p>
 
-<h1 align="center">🖤 VantaBlack</h1>
+<h1 align="center">🖤 Vanta Black</h1>
 
 <p align="center">
   <b>A pure black theme for Obsidian.</b><br>
@@ -12,8 +12,8 @@
 <p align="center">
   <img alt="Obsidian theme" src="https://img.shields.io/badge/Obsidian-theme-000000?style=for-the-badge&logo=obsidian&logoColor=white">
   <img alt="Dark mode" src="https://img.shields.io/badge/mode-dark-000000?style=for-the-badge">
-  <img alt="Version" src="https://img.shields.io/github/v/release/ideal1010101/Obsidian-VantaBlack-Theme?style=for-the-badge&color=000000">
-  <img alt="License" src="https://img.shields.io/github/license/ideal1010101/Obsidian-VantaBlack-Theme?style=for-the-badge&color=000000">
+  <img alt="Version" src="https://img.shields.io/github/v/release/idealyx/Obsidian-VantaBlack-Theme?style=for-the-badge&color=000000">
+  <img alt="License" src="https://img.shields.io/github/license/idealyx/Obsidian-VantaBlack-Theme?style=for-the-badge&color=000000">
 </p>
 
 ---
@@ -32,7 +32,7 @@
 
 ## 🖼️ Preview
 
-![VantaBlack preview](docs/Images/preview.png)
+![Vanta Black preview](docs/Images/preview.png)
 
 ## 📦 Installation
 
@@ -40,20 +40,20 @@
 
 1. Open **Settings → Appearance**
 2. Click **Manage** next to *Themes*
-3. Search for **VantaBlack** and click **Install and use**
+3. Search for **Vanta Black** and click **Install and use**
 
 ### Manual
 
 1. Download `theme.css` and `manifest.json` from the [latest release](../../releases/latest)
 2. Open your vault folder and go to `.obsidian/themes/`
-3. Create a folder named `VantaBlack` and put both files inside
-4. In Obsidian go to **Settings → Appearance → Themes** and select **VantaBlack**
+3. Create a folder named `Vanta Black` and put both files inside
+4. In Obsidian go to **Settings → Appearance → Themes** and select **Vanta Black**
 
 > [!IMPORTANT]
 > The folder name must match the `name` field in `manifest.json`, otherwise Obsidian will not list the theme.
 
 > [!TIP]
-> Set **Base color scheme** to **Dark** in *Settings → Appearance*. VantaBlack is designed for dark mode only.
+> Set **Base color scheme** to **Dark** in *Settings → Appearance*. Vanta Black is designed for dark mode only.
 
 ## 🧩 Design system
 
@@ -105,4 +105,4 @@ Found something that looks off? Please [open an issue](../../issues) and attach 
 
 ## 📄 License
 
-[MIT](LICENSE) © ideal1010101
+[MIT](LICENSE) © idealyx
