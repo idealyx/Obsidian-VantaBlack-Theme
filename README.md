@@ -32,6 +32,8 @@
 
 ## 🖼️ Preview
 
+![VantaBlack preview](docs/Images/screenshot.png)
+
 ![VantaBlack preview](docs/Images/preview.png)
 
 ## 📦 Installation
