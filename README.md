@@ -30,19 +30,9 @@
 | 🎨 | **Monochrome accent** | Buttons, toggles and links follow the same black and white language. |
 | 📱 | **Desktop and mobile** | Black backgrounds on the mobile toolbar and drawers too. |
 
-## 🖼️ Screenshots
+## 🖼️ Preview
 
-**Editor**
-
-![Editor](docs/Images/editor.png)
-
-**Sidebar and search**
-
-![Sidebar and search](docs/Images/sidebar.png)
-
-**Settings**
-
-![Settings](docs/Images/settings.png)
+![VantaBlack preview](docs/Images/preview.png)
 
 ## 📦 Installation
 
