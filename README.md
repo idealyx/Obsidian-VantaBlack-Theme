@@ -81,7 +81,8 @@
 
 <br>
 
-All values are CSS variables at the top of `theme.css`. You can override them in a CSS snippet:
+All values are CSS variables at the top of `theme.css`. 
+You can override them in a CSS snippet:
 
 ```css
 body {
