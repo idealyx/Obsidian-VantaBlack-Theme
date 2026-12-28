@@ -99,7 +99,8 @@ body {
 - [x] Interfaz negra pura
 - [x] Sistema unificado de espaciado y radios
 - [x] Menús y modales translúcidos
-- [ ] Modo claro
+- [x] Resaltado dorado en búsquedas y Ctrl+F
+- [ ] Pulido de tablas, callouts y bloques de código
 - [ ] Ajuste opcional del color de acento
 - [ ] Pulido específico para plugins
 

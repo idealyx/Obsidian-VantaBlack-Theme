@@ -81,8 +81,7 @@
 
 <br>
 
-All values are CSS variables at the top of `theme.css`. 
-You can override them in a CSS snippet:
+All values are CSS variables at the top of `theme.css`. You can override them in a CSS snippet:
 
 ```css
 body {
@@ -100,7 +99,8 @@ body {
 - [x] Pure black interface
 - [x] Unified spacing and radius system
 - [x] Translucent menus and modals
-- [ ] Light mode
+- [x] Gold highlights for search and Ctrl+F
+- [ ] Refined tables, callouts and code blocks
 - [ ] Optional accent color setting
 - [ ] Plugin-specific polish
 
