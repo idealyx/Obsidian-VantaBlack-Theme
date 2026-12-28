@@ -551,6 +551,46 @@ table {
   background-color: var(--void-white-20);
 }
 
+/* ---------- Find in note (Ctrl+F) and search highlights: gold ---------- */
+body {
+  --void-gold: #ffc800;
+  --void-gold-soft: rgba(255, 200, 0, 0.35);
+}
+
+/* Editing view: all matches soft gold, current match solid gold */
+body .cm-searchMatch {
+  background-color: var(--void-gold-soft);
+  outline: 1px solid var(--void-gold-soft);
+  border-radius: 4px;
+}
+
+body .cm-searchMatch.cm-searchMatch-selected {
+  background-color: var(--void-gold);
+  outline-color: var(--void-gold);
+  color: var(--void-black);
+}
+
+body .cm-searchMatch.cm-searchMatch-selected * {
+  color: var(--void-black);
+}
+
+/* Reading view find */
+body .search-highlight > div {
+  background-color: var(--void-gold-soft);
+  border-radius: 4px;
+}
+
+body .search-highlight > div.is-active {
+  background-color: var(--void-gold);
+}
+
+/* Matches in the global search panel */
+body .search-result-file-matched-text {
+  background-color: var(--void-gold-soft);
+  color: var(--void-white);
+  border-radius: 4px;
+}
+
 /* ---------- Mobile ---------- */
 body.is-mobile .mobile-navbar,
 body.is-mobile .mobile-toolbar,
